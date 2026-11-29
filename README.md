@@ -20,11 +20,7 @@ Client tested on Android
 
 ## Demo
 
-
-
 https://github.com/user-attachments/assets/a72762f3-526b-4b9f-9625-1ea73959990c
-
-
 
 ## Screenshots
 
