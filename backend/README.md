@@ -1,6 +1,20 @@
-# Auth backend (Dart, shelf)
+<div align="center">
 
-Backend of the auth module: registration with e-mail confirmation, sign-in by password or one-time code, server-side sessions. Dart 3.11, `shelf`, PostgreSQL 16. The client is in [`../frontend`](../frontend); the overview is in the [root README](../README.md).
+# Flutter Shelf Auth Module · Backend
+
+**Backend of the auth module: registration with e-mail confirmation, sign-in by password or one-time code, server-side sessions.**
+
+[![Dart](https://img.shields.io/badge/Dart-3.11-0175C2?logo=dart&logoColor=white)](https://dart.dev)
+[![shelf](https://img.shields.io/badge/Backend-shelf-0175C2?logo=dart&logoColor=white)](https://pub.dev/packages/shelf)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org)
+[![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](../docker/docker-compose.yml)
+[![Tests](https://img.shields.io/badge/tests-59%20passing-success)](#tests)
+
+<img src="https://raw.githubusercontent.com/TrusTa01/TrusTa01/main/assets/lang/seg-en-on.svg" alt="English"><a href="README.ru.md"><img src="https://raw.githubusercontent.com/TrusTa01/TrusTa01/main/assets/lang/seg-ru-off.svg" alt="Русский"></a>
+
+</div>
+
+The client is in [`../frontend`](../frontend/README.md); the overview and key decisions are in the [root README](../README.md).
 
 ## Run
 

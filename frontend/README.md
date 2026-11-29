@@ -1,6 +1,20 @@
-# Auth client (Flutter)
+<div align="center">
 
-Flutter client of the auth module: welcome screen, sign-in by password or e-mail code, three-step registration, account screen. The backend is in [`../backend`](../backend); the overview is in the [root README](../README.md).
+# Flutter Shelf Auth Module · Client
+
+**Flutter client of the auth module: welcome screen, sign-in by password or e-mail code, three-step registration, account screen.**
+
+[![Flutter](https://img.shields.io/badge/Flutter-Cubit%20·%20auto__route-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
+[![Dart](https://img.shields.io/badge/Dart-3.11-0175C2?logo=dart&logoColor=white)](https://dart.dev)
+[![Dio](https://img.shields.io/badge/Network-Dio-0175C2)](https://pub.dev/packages/dio)
+
+Tested on Android
+
+<img src="https://raw.githubusercontent.com/TrusTa01/TrusTa01/main/assets/lang/seg-en-on.svg" alt="English"><a href="README.ru.md"><img src="https://raw.githubusercontent.com/TrusTa01/TrusTa01/main/assets/lang/seg-ru-off.svg" alt="Русский"></a>
+
+</div>
+
+The backend is in [`../backend`](../backend/README.md); the overview, screenshots and demo video are in the [root README](../README.md).
 
 ## Run
 
