@@ -20,7 +20,11 @@
 
 ## Демо
 
-https://github.com/user-attachments/assets/cf8d6a7d-4c13-4d08-b49c-987506a79b84
+
+
+https://github.com/user-attachments/assets/ed8e49e8-7749-49d5-aa35-8e1fcfe3111f
+
+
 
 ## Скриншоты
 
