@@ -27,7 +27,7 @@ dependencies:
   # state management
   flutter_bloc: ^9.1.1
   equatable: ^2.0.8
-  flutter_hooks: ^0.21.3+1
+  flutter_hooks: ^0.21.4
 
   # di
   get_it: ^9.2.1
