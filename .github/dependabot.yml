@@ -2,16 +2,25 @@ version: 2
 updates:
   - package-ecosystem: "pub"
     directory: "/backend"
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
   - package-ecosystem: "pub"
     directory: "/frontend"
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
   - package-ecosystem: "docker"
     directory: "/backend"
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
