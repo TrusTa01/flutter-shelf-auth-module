@@ -1,5 +1,5 @@
 # Build stage: resolve dependencies and compile a native executable.
-FROM dart:3.11 AS build
+FROM dart:3.14 AS build
 
 WORKDIR /app
 COPY pubspec.yaml pubspec.lock ./
